@@ -103,27 +103,26 @@ Hi! I'm <b>Harsha Reddy</b>, a B.Tech graduate in Artificial Intelligence and Da
 
 <hr>
 
-<h2>💡POCs – Proof of Concepts</h2>
+<h2>💡 POCs – Proof of Concepts</h2>
 
 <p><strong>CORE JAVA</strong></p>
 
-<p>4 POCs</p>
+<p>5 POCs</p>
 
-<h3>Tic-Tac-Toe</h3>
+<h3>1. <a href="https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/Gameapp.java">Tic-Tac-Toe</a></h3>
 <p>Two-player Java game using 2D arrays and winning logic.</p>
 
-<h3>Shoe Store</h3>
+<h3>2. <a href="https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/ShoeStore.java">Shoe Store</a></h3>
 <p>Multiple brands, product selection and automated billing.</p>
 
-<h3>Producer-Consumer</h3>
+<h3>3. <a href="https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/ProducerConsumer.java">Producer-Consumer</a></h3>
 <p>Multithreading using wait() and notify().</p>
 
-<h3>BookMyShow</h3>
+<h3>4. <a href="https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/BookMyShow.java">BookMyShow</a></h3>
 <p>Ticket booking with synchronization and multithreading.</p>
 
-<h3> Snake and Ladder</h3>
-<p>Developed a two-player Java game with dice rolling, snake and ladder movements, and automatic winner detection.</p>
-
+<h3>5. <a href="https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/SnakeLadder.java">Snake and Ladder</a></h3>
+<p>Two-player Java game with dice rolling, snake and ladder movements, and automatic winner detection.</p>
 <h2>📂 All My Public Repositories</h2>
 
 <p>
