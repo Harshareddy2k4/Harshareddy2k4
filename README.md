@@ -68,45 +68,61 @@ Hi! I'm <b>Harsha Reddy</b>, a B.Tech graduate in Artificial Intelligence and Da
   <img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode" />
 </p>
 
-## 🚀 Featured Projects
 
-### 1. Shoe Store & Billing Application
+<h2>🚀 Projects</h2>
 
-- Developed a Java-based shoe store and billing application.
-- Implemented product selection and brand-wise billing.
-- Used nested switch-case, do-while and Scanner.
+<h3>01. NLP-Based Sentiment Analysis System</h3>
 
-[View Project](https://github.com/Harshareddy2k4/java-core/blob/master/src/com/logicalstmts/Switch1.java)
+<p><strong>Python</strong></p>
 
-### 2. Tic-Tac-Toe Game
+<p>Python · Pandas · Scikit-learn</p>
 
-- Developed a two-player game using Java.
-- Implemented 2D arrays and conditional logic.
+<p>Developed an NLP-based system to classify customer reviews and social media posts as positive, negative, or neutral.</p>
 
-[View Project](https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/Gameapp.java)
+<ul>
+  <li>Text preprocessing and tokenization.</li>
+  <li>Stopword removal and feature extraction.</li>
+  <li>Machine learning classification using Scikit-learn.</li>
+  <li>Sentiment trend visualization.</li>
+</ul>
 
-### 3. Producer-Consumer Application
+<h3>02. Blockchain-Based Agriculture Supply Chain System</h3>
 
-- Implemented Java multithreading.
-- Used wait() and notify() for thread communication.
+<p><strong>Team Project</strong></p>
 
-[View Project](https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/ProducerConsumer.java)
+<p>Java · Spring Boot · React · MySQL</p>
 
-### 4. BookMyShow Application
+<p>A 4-member team project for transparent and traceable agriculture supply chain management.</p>
 
-- Developed a multithreaded ticket-booking simulation in Java.
+<ul>
+  <li>Blockchain logic using Java.</li>
+  <li>Block creation and SHA-256 hashing.</li>
+  <li>REST APIs using Spring Boot.</li>
+  <li>Responsive React frontend.</li>
+</ul>
 
-[View Project](https://github.com/Harshareddy2k4/java-core/blob/master/src/com/application/BookMyShow.java)
+<hr>
 
-### 5. Blockchain-Powered Agriculture Management System
+<h2>💡POCs – Proof of Concepts</h2>
 
-- Working on an agriculture management project.
-- Backend: Java and Spring Boot.
-- Frontend: React.
-- Database: MySQL.
+<p><strong>CORE JAVA</strong></p>
 
----
+<p>4 POCs</p>
 
+<h3>Tic-Tac-Toe</h3>
+<p>Two-player Java game using 2D arrays and winning logic.</p>
+
+<h3>Shoe Store</h3>
+<p>Multiple brands, product selection and automated billing.</p>
+
+<h3>Producer-Consumer</h3>
+<p>Multithreading using wait() and notify().</p>
+
+<h3>BookMyShow</h3>
+<p>Ticket booking with synchronization and multithreading.</p>
+
+<h3> Snake and Ladder</h3>
+<p>Developed a two-player Java game with dice rolling, snake and ladder movements, and automatic winner detection.</p>
 
 <h2>📂 All My Public Repositories</h2>
 
