@@ -21,25 +21,35 @@
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
+</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=spring](https://skillicons.dev/icons?i=spring)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring" />
+</p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
 
-### Database & Tools
+### 🗄️ Database
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,eclipse,vscode](https://skillicons.dev/icons?i=mysql,git,github,eclipse,vscode)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
----
+### 🔧 Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode" />
+</p>
 
 ## 🚀 Featured Projects
 
