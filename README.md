@@ -1,23 +1,40 @@
-# 👋 Hi, I'm Harsha Reddy
 
-### Java Developer | Backend Developer | AI & Data Science Graduate
+<h1 align="left">👋 Hi, I'm Harsha Reddy</h1>
 
-\<p align="left">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A3E635&width=600&lines=Java+Developer;Spring+Boot+Enthusiast;Backend+Development;Building+Real-World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=A3E635\&width=600\&lines=Java+Developer;Spring+Boot+Enthusiast;Backend+Development;Building+Real-World+Projects)" /> \</p>
+<h3 align="left">Java Developer | Backend Developer | AI & Data Science Graduate</h3>
 
-\<p align="left">   \<a href="[https://github.com/Harshareddy2k4](https://github.com/Harshareddy2k4)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/harsha-reddy-560910358/](https://www.linkedin.com/in/harsha-reddy-560910358/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A3E635&width=600&lines=Java+Developer;Spring+Boot+Enthusiast;Backend+Development;Building+Real-World+Projects" />
+</p>
 
----
+<p align="left">
+  <a href="https://github.com/Harshareddy2k4">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/harsha-reddy-560910358/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-## 👨‍💻 About Me
+<hr/>
 
-- 🎓 B.Tech graduate in Artificial Intelligence and Data Science.
-- 💻 Interested in Java and Backend Development.
-- 🌱 Currently learning Spring Boot and REST APIs.
-- 🗄️ Interested in database management and software development.
-- 🚀 Building practical projects to improve my development skills.
-- 🎯 Aspiring to become a skilled Software Developer.
+<h2>👨‍💻 About Me</h2>
 
----
+<p>
+Hi! I'm <b>Harsha Reddy</b>, a B.Tech graduate in Artificial Intelligence and Data Science, passionate about Java development and building real-world software applications.
+</p>
+
+<ul>
+  <li>🎓 B.Tech in Artificial Intelligence and Data Science</li>
+  <li>💻 Interested in Java and Backend Development</li>
+  <li>🌱 Currently learning Spring Boot and REST APIs</li>
+  <li>🗄️ Working with MySQL and database management</li>
+  <li>🚀 Building practical projects to improve my development skills</li>
+  <li>🎯 Aspiring to become a professional Software Developer</li>
+</ul>
+
+<p><b>My Goal:</b> To build efficient and reliable software applications while continuously improving my technical skills.</p>
+
 
 ## 🛠️ Technical Skills
 
@@ -90,33 +107,64 @@
 
 ---
 
-## 📂 All My Public Repositories
 
-\<!-- REPO-LIST\:START -->
+<h2>📂 All My Public Repositories</h2>
+
+<p>
+  Explore my Java programs, projects and other development work.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Harshareddy2k4?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-All%20Repositories-A3E635?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
+
+<!-- REPO-LIST:START -->
 
 *Your public repositories will be automatically listed here using GitHub Actions.*
 
-\<!-- REPO-LIST\:END -->
+<!-- REPO-LIST:END -->
 
-[Explore All My Repositories →](https://github.com/Harshareddy2k4?tab=repositories)
+<h2>📊 GitHub Statistics</h2>
 
----
+<p align="center">
+  <img width="48%" src="https://gitshine.com/api?username=Harshareddy2k4&show_icons=true&theme=github_dark&hide_border=true&title_color=A3E635&icon_color=A3E635" />
 
-## 📊 GitHub Statistics
+  <img width="48%" src="https://gitshine.com/api/top-langs/?username=Harshareddy2k4&layout=compact&theme=github_dark&hide_border=true&title_color=A3E635" />
+</p>
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Harshareddy2k4&show_icons=true&theme=github_dark&hide_border=true&title_color=A3E635&icon_color=A3E635](https://github-readme-stats.vercel.app/api?username=Harshareddy2k4\&show_icons=true\&theme=github_dark\&hide_border=true\&title_color=A3E635\&icon_color=A3E635)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Harshareddy2k4&layout=compact&theme=github_dark&hide_border=true&title_color=A3E635](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshareddy2k4\&layout=compact\&theme=github_dark\&hide_border=true\&title_color=A3E635)" /> \</p>
+<h2>🔥 Contribution Streak</h2>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Harshareddy2k4&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Harshareddy2k4\&theme=github-dark-blue\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Harshareddy2k4&theme=github-dark-blue&hide_border=true" />
+</p>
 
----
 
-## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/Harshareddy2k4](https://github.com/Harshareddy2k4)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://www.linkedin.com/in/harsha-reddy-560910358/](https://www.linkedin.com/in/harsha-reddy-560910358/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)"/>   \</a> \</p>
 
----
+<h2 align="left">🤝 Connect With Me</h2>
 
-\<p align="center">   \<b>✨ Learning, Building and Growing Every Day! ✨\</b> \</p>
+<p align="left">
+  <a href="https://github.com/Harshareddy2k4">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-\<p align="center">   \<i>Thanks for visiting my GitHub profile!\</i> \</p>
+  <a href="https://www.linkedin.com/in/harsha-reddy-560910358/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<hr/>
+
+<h3 align="center">✨ Learning, Building and Growing Every Day! ✨</h3>
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile!</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Harshareddy2k4&label=Profile%20Views&color=A3E635&style=flat" />
+</p>
+
 
